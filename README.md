@@ -1,35 +1,39 @@
 # Air-Writing-and-Character-Recognition
-Basically it's open cv python project where user can draw any alphabets or number in the frame using his index finger tip and after that our model can recognize which alphabets or number is written.
 
-# How To Run
-1. Make sure you have Already installed Python
-2. First Open the CMD and open this Directory and after that run this command 
+Basically, it's an OpenCV Python project where a user can draw any alphabet or number in the frame using their index fingertip. The model then recognizes the alphabet or number that was written.
 
-    pip install -r requirement.txt
-    
-    after some time all the required packages will be installed
-3. Now run the app.py file
-    
-    python app.py
-   
-   wait for server to run successfully
-4. Goto the browser and open
-    
-    http://127.0.0.1:5000/
-    
-# Screen Shots
-Hand Detect:-
+## How To Run
 
-![image](https://user-images.githubusercontent.com/59532169/169994824-f118affc-4dfb-4886-803a-c0a6dc57eb06.png) 
+1. Make sure Python is already installed.
+2. Open CMD/Terminal, navigate to the project directory, and run:
 
-Recognize Number:-
+   ```bash
+   pip install -r requirement.txt
+   ```
 
-![image](https://user-images.githubusercontent.com/59532169/169995398-81ec6310-b0ac-441b-adad-0218b4318705.png)
+3. Run the application:
 
-Recognize Alphabet:-
+   ```bash
+   python app.py
+   ```
 
-![image](https://user-images.githubusercontent.com/59532169/169995526-c736abf1-2ba2-4d2a-8a74-01b99ab7b271.png)
+4. Wait for the server to start successfully.
+5. Open your browser and visit:
 
-Demo Video:-
+   ```
+   http://127.0.0.1:5000/
+   ```
 
-https://user-images.githubusercontent.com/59532169/169997357-f720a0b4-f534-42fe-9042-764af3b2bb18.mp4
+## Screenshots
+
+### Hand Detection
+
+<img width="1285" height="696" alt="detect_hand" src="https://github.com/user-attachments/assets/ab7401d3-e6d5-4904-a2c5-1c32b43aac5b" />
+
+### Numbers Detection
+
+<img width="1297" height="702" alt="detect_numbers" src="https://github.com/user-attachments/assets/a730cb32-0325-46c7-9ba9-596eb3d6fd5b" />
+
+### Alphabets Detection
+
+<img width="1324" height="706" alt="detect_alphabets" src="https://github.com/user-attachments/assets/d00608b0-d1f0-45e4-994e-a7ddd35de32a" />
