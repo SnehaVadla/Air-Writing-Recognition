@@ -30,10 +30,10 @@ Basically, it's an OpenCV Python project where a user can draw any alphabet or n
 
 <img width="1285" height="696" alt="detect_hand" src="https://github.com/user-attachments/assets/ab7401d3-e6d5-4904-a2c5-1c32b43aac5b" />
 
-### Numbers Detection
+### Number Recognition
 
 <img width="1297" height="702" alt="detect_numbers" src="https://github.com/user-attachments/assets/a730cb32-0325-46c7-9ba9-596eb3d6fd5b" />
 
-### Alphabets Detection
+### Alphabet Recognition
 
 <img width="1324" height="706" alt="detect_alphabets" src="https://github.com/user-attachments/assets/d00608b0-d1f0-45e4-994e-a7ddd35de32a" />
